@@ -1,0 +1,11 @@
+.build/
+.swiftpm/
+build/
+*.app
+.DS_Store
+*.svp
+*.vfp
+*.wav
+*.flac
+*.mp3
+*.dmg
